@@ -11,6 +11,6 @@ Este proyecto contiene una aplicación web desarrollada con **Flask** que incluy
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/TU_USUARIO/flask_app.git
+git clone https://github.com/claudiocamus233/flask_app.git
 cd flask_app
 
