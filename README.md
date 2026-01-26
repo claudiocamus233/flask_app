@@ -7,7 +7,7 @@ Este proyecto contiene una aplicación web desarrollada con **Flask** que incluy
 
 ---
 
-## 🚀 Instalación y ejecución
+## Instalación y ejecución
 
 ### 1. Clonar el repositorio
 ```bash
